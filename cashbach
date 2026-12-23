@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кэшбэк и скидки на маркетплейсах</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        body {
+            background: #f5f7fa;
+            color: #1a1a2e;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 20px;
+            color: white;
+            margin-bottom: 30px;
+        }
+        header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+        .card h2 {
+            font-size: 1.4em;
+            margin-bottom: 15px;
+            color: #764ba2;
+        }
+        .partner-grid {
+            display: grid;
+            gap: 15px;
+        }
+        .partner-item {
+            background: #f8f9ff;
+            border-radius: 12px;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 1px solid #e8e8ff;
+        }
+        .partner-info h3 {
+            margin-bottom: 5px;
+        }
+        .partner-info p {
+            font-size: 0.9em;
+            color: #666;
+        }
+        .btn {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background: #5a6fd6;
+            transform: scale(1.03);
+        }
+        .steps {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            counter-reset: step;
+        }
+        .step {
+            counter-increment: step;
+            padding: 12px 15px 12px 45px;
+            background: #f0f4ff;
+            border-radius: 10px;
+            position: relative;
+        }
+        .step::before {
+            content: counter(step);
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 25px;
+            height: 25px;
+            background: #667eea;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.9em;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #888;
+            font-size: 0.9em;
+        }
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.5em; }
+            .partner-item { flex-direction: column; gap: 10px; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 Кэшбэк + Скидки</h1>
+            <p>Покупай на Ozon, Wildberries, AliExpress и получай до 15% назад</p>
+        </header>
+
+        <div class="card">
+            <h2>🎯 Как это работает</h2>
+            <div class="steps">
+                <div class="step">Выбираешь магазин ниже</div>
+                <div class="step">Переходишь по нашей ссылке</div>
+                <div class="step">Покупаешь как обычно</div>
+                <div class="step">Получаешь кэшбэк на карту</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>🛒 Популярные магазины</h2>
+            <div class="partner-grid">
+                <div class="partner-item">
+                    <div class="partner-info">
+                        <h3>Ozon</h3>
+                        <p>Кэшбэк до 7%</p>
+                    </div>
+                    <a href="#" class="btn">Получить скидку</a>
+                </div>
+                <div class="partner-item">
+                    <div class="partner-info">
+                        <h3>Wildberries</h3>
+                        <p>Кэшбэк до 10%</p>
+                    </div>
+                    <a href="#" class="btn">Получить скидку</a>
+                </div>
+                <div class="partner-item">
+                    <div class="partner-info">
+                        <h3>AliExpress</h3>
+                        <p>Кэшбэк до 15%</p>
+                    </div>
+                    <a href="#" class="btn">Получить скидку</a>
+                </div>
+            </div>
+            <p style="margin-top:15px; font-size:0.9em; color:#888;">Скоро добавим Яндекс.Маркет, СберМегаМаркет и другие</p>
+        </div>
+
+        <div class="card">
+            <h2>📝 Оставить заявку</h2>
+            <p style="margin-bottom:15px;">Если хочешь получить индивидуальный промокод или задать вопрос — напиши нам.</p>
+            <a href="#" class="btn">Написать в Telegram</a>
+        </div>
+
+        <footer>
+            © 2026 — Сервис партнёрских скидок. Все права защищены.
+        </footer>
+    </div>
+</body>
+</html>
